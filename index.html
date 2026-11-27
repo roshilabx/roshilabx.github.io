@@ -31,37 +31,11 @@
   </header>
 
   <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> ENGINEERING THE FOUNDATION</div>
-        <h1>Making complex<br><span class="gradient-text">infrastructure</span><br>work in production.</h1>
-        <p class="hero-lede">I’m <strong>Roshan Wankhede</strong> — a Senior Kubernetes &amp; Linux Infrastructure Engineer with 15+ years in IT, focused on reliable production platforms, bare-metal systems and the engineering underneath them.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
-          <a class="button button-ghost" href="https://www.linkedin.com/in/roshanwankhede/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>15+</strong><span>Years in IT</span></div><i></i>
-          <div><strong>Production</strong><span>First mindset</span></div><i></i>
-          <div><strong>On-prem</strong><span>Infrastructure focus</span></div>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="Decorative Kubernetes terminal illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="terminal-card">
-          <div class="terminal-top"><div class="window-dots"><b></b><b></b><b></b></div><span>roshi@lab:~</span><span class="terminal-live">● SYSTEM READY</span></div>
-          <div class="terminal-body">
-            <p><span class="prompt">roshi@lab</span>:<span class="path">~</span>$ kubectl get nodes</p>
-            <div class="terminal-table"><span>NAME</span><span>STATUS</span><span>ROLE</span></div>
-            <div class="terminal-table row-data"><span>k8s-control-01</span><em>Ready</em><span>control-plane</span></div>
-            <div class="terminal-table row-data"><span>k8s-worker-01</span><em>Ready</em><span>worker</span></div>
-            <div class="terminal-table row-data"><span>k8s-worker-02</span><em>Ready</em><span>worker</span></div>
-            <p class="terminal-gap"><span class="prompt">roshi@lab</span>:<span class="path">~</span>$ <span class="cursor"></span></p>
-            <div class="terminal-foot"><span>● containerd</span><span>● networking</span><span>● storage</span></div>
-          </div>
-        </div>
-        <div class="float-chip chip-k8s"><span class="chip-icon">⎈</span><span>KUBERNETES<small>PLATFORM ENGINEERING</small></span></div>
-        <div class="float-chip chip-linux"><span class="chip-icon">⌘</span><span>LINUX<small>SYSTEMS &amp; OPERATIONS</small></span></div>
+    <section class="brand-hero" id="home" aria-label="RoshiLabX infrastructure engineering">
+      <img class="brand-hero-image" src="assets/roshilabx-hero.webp" alt="RoshiLabX — Learn, Build, Deploy. A blue-lit data centre with Kubernetes, Linux, AI, Grafana, Prometheus, FluxCD and Docker symbols.">
+      <div class="brand-hero-actions">
+        <a class="button button-primary" href="#experience">Explore experience <span>↘</span></a>
+        <a class="button button-ghost" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">Explore GitHub <span>↗</span></a>
       </div>
       <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
     </section>
@@ -76,7 +50,11 @@
           <p>One of my key platform experiences has been supporting the Docker-to-containerd migration across nine production Kubernetes clusters, achieving the migration with zero downtime. I also work on complex infrastructure investigations involving kubelet and containerd, Linux performance and kernel issues, storage paths and multipath, networking, and production reliability.</p>
           <p>I bring a hands-on, operations-first approach: start with evidence, understand the full infrastructure path, isolate the failure domain, make controlled changes and verify the outcome. I build practical Bash-based diagnostic tools and value clear runbooks, repeatable checks and knowledge sharing over automation for its own sake.</p>
           <p>Through RoshiLabX, I share practical notes, lab work and lessons from Kubernetes, Linux, storage and platform engineering—with a focus on how infrastructure behaves in real production environments.</p>
-          <div class="experience-line"><span>ENTERPRISE ENVIRONMENTS</span><strong>CEVA Logistics / Megamax Services&nbsp; · &nbsp;Tech Mahindra (Jackson National)&nbsp; · &nbsp;HSBC Software&nbsp; · &nbsp;HCL Technologies (Deutsche Bank)&nbsp; · &nbsp;Ericsson India&nbsp; · &nbsp;NaviSite India</strong></div>
+          <div class="experience-line">
+            <span>EMPLOYERS &amp; ENTERPRISE CLIENT ENVIRONMENTS</span>
+            <strong>CEVA Logistics · Megamax Services · Tech Mahindra · HSBC Software · HCL Technologies · Deutsche Bank · Ericsson India · NaviSite India</strong>
+            <small>Jackson National — client environment through Tech Mahindra</small>
+          </div>
         </div>
       </div>
     </section>
@@ -98,35 +76,10 @@
     <section class="section-wrap experience-section" id="experience">
       <div class="section-heading"><div><div class="section-label">03 / EXPERIENCE</div><h2>Enterprise operations<span class="accent">.</span></h2></div><p>Experience supporting business-critical infrastructure in large enterprise environments.</p></div>
       <div class="timeline">
-        <article class="timeline-item"><span class="timeline-dot"></span><div>
-          <div class="timeline-top"><h3>CEVA Logistics / Megamax Services</h3><span>Senior Kubernetes Platform Engineer · Oct 2022 – Present</span></div>
-          <p>Provision and operate production-grade bare-metal Kubernetes clusters using kubeadm and Kubespray, including version upgrades (v1.18–v1.23), node scaling, certificate rotation and planned maintenance. Led the zero-downtime migration of nine production clusters from Docker to containerd. Operate Ceph distributed storage, including OSD lifecycle management and rolling multi-cluster upgrades to v16.2.14 with zero data loss. Maintain Prometheus, Grafana, Thanos and EFK observability; troubleshoot Linux and Kubernetes control-plane incidents, coordinate kernel upgrades and hardware replacements, and contribute to on-call, RCA and runbook practices.</p>
-        </div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div>
-          <div class="timeline-top"><h3>Tech Mahindra <small>(Client: Jackson National)</small></h3><span>Senior Software Engineer — Kubernetes Platform · Apr 2022 – Sep 2022</span></div>
-          <p>Managed Kubernetes clusters on on-premises KVM infrastructure and AKS, performing cluster upgrades, node maintenance and certificate lifecycle management. Administered Rancher multi-tenancy, namespace quotas and granular RBAC across development, staging and production. Supported Apache Kafka brokers and Kubernetes pods in production, and collaborated on bare-metal scalability, security hardening and node lifecycle planning.</p>
-        </div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div>
-          <div class="timeline-top"><h3>HSBC Software Pvt Ltd</h3><span>Senior System Administrator / Practice Lead · Jan 2017 – Mar 2022</span></div>
-          <p>Led Linux production operations across 200+ mission-critical banking servers and sustained 100% OS-hardening compliance, including firewalld, iptables, audit controls and CIS-aligned baselines. Investigated kernel crashes, filesystem faults and network routing failures; optimized RHEL and SUSE systems. Deployed and maintained Veritas clusters for high-availability database systems, conducted disaster-recovery drills and used Ansible, Python and Bash automation to reduce manual operational effort by over 60%.</p>
-        </div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div>
-          <div class="timeline-top"><h3>HCL Technologies (Deutsche Bank) · Ericsson India · NaviSite India</h3><span>Senior Specialist / System Engineer · Nov 2010 – Dec 2016</span></div>
-          <p>Provided L3 Linux and Solaris support with kernel-level troubleshooting, storage uplift, server builds and PXE provisioning. Administered enterprise estates of 10,000–22,000+ physical and virtual servers and managed Veritas VxVM and Cluster. Automated Veritas operations with Python, eliminating over 60% of manual operational steps. Implemented patch-management pipelines and REAR backup solutions, and participated in disaster-recovery and security-compliance programmes.</p>
-        </div></article>
-      </div>
-      <p class="section-footnote">Employment history and responsibilities are summarized from the CV. Client and enterprise environments are shown under the relevant engagement.</p>
-    </section>
-
-    <section class="section-wrap work-section" id="work">
-      <div class="section-heading"><div><div class="section-label">04 / SELECTED WORK</div><h2>Problems worth solving<span class="accent">.</span></h2></div><p>Representative engineering work. Sensitive production details are intentionally excluded; public write-ups and repositories can be linked as they are published.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-featured"><div class="project-top"><span class="project-type">01 / PLATFORM ENGINEERING</span><span class="project-symbol">⎈</span></div><h3>Docker to containerd migration</h3><p>Supported migration of Kubernetes production workloads from Docker to containerd across nine production clusters, with a zero-downtime outcome.</p><div class="project-tags"><span>Kubernetes</span><span>containerd</span><span>CRI</span></div><div class="project-bottom"><span>PLATFORM · MIGRATION</span><span class="arrow-mark">↗</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">02 / STORAGE</span><span class="project-symbol">◈</span></div><h3>Ceph &amp; persistent storage</h3><p>Operational troubleshooting across Ceph and Rook-Ceph: OSD health, capacity, placement groups, persistent volumes and storage-path visibility.</p><div class="project-tags"><span>Ceph</span><span>Rook</span><span>Linux storage</span></div><div class="project-bottom"><span>STORAGE · RESILIENCE</span><span class="arrow-mark">↗</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">03 / RELIABILITY</span><span class="project-symbol">⌘</span></div><h3>Production diagnostics toolkit</h3><p>Practical Bash-based checks for Kubernetes node health, RX error monitoring, DiskPressure investigation and Linux configuration validation.</p><div class="project-tags"><span>Bash</span><span>SSH</span><span>Read-only checks</span></div><div class="project-bottom"><span>OPERATIONS · DIAGNOSTICS</span><span class="arrow-mark">↗</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">04 / DELIVERY</span><span class="project-symbol">⇢</span></div><h3>Container image &amp; GitOps workflow</h3><p>Building a lab delivery workflow with Harbor for image storage, Tekton for pipeline execution and Argo CD for Kubernetes deployment.</p><div class="project-tags"><span>Harbor</span><span>Tekton</span><span>Argo CD</span></div><div class="project-bottom"><span>CI/CD · GITOPS LAB</span><span class="arrow-mark">↗</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">05 / LINUX</span><span class="project-symbol">⌁</span></div><h3>Kernel crash &amp; node investigations</h3><p>Hands-on investigation using journal and kubelet logs, kdump, vmcore artefacts, sysctl, systemd and node-level diagnostics.</p><div class="project-tags"><span>Linux</span><span>kdump</span><span>RCA</span></div><div class="project-bottom"><span>SYSTEMS · ROOT CAUSE</span><span class="arrow-mark">↗</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-type">06 / NETWORK &amp; STORAGE</span><span class="project-symbol">⌖</span></div><h3>Multipath and Kubernetes storage mapping</h3><p>Collecting pod, node, filesystem, device and WWID information to trace Kubernetes workloads to underlying storage paths.</p><div class="project-tags"><span>Multipath</span><span>WWID</span><span>Linux</span></div><div class="project-bottom"><span>STORAGE · TRACEABILITY</span><span class="arrow-mark">↗</span></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>CEVA Logistics / Megamax Services</h3><span>Senior Kubernetes Platform Engineer · Oct 2022 – Present</span></div><p>Provision and operate production bare-metal Kubernetes clusters using kubeadm and Kubespray; manage upgrades, node scaling, certificate rotation and maintenance. Led zero-downtime Docker-to-containerd migration across nine production clusters. Operate Ceph storage and multi-cluster upgrades, maintain Prometheus, Grafana, Thanos and EFK observability, and lead production troubleshooting and RCA.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>Tech Mahindra <small>(Client: Jackson National)</small></h3><span>Senior Software Engineer – Kubernetes Platform · Apr 2022 – Sep 2022</span></div><p>Managed Kubernetes clusters on on-premises KVM and AKS; performed cluster upgrades, node maintenance and certificate lifecycle management. Administered Rancher multi-tenancy, namespace quotas and RBAC, and supported Apache Kafka brokers and pods in production.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>HSBC Software Pvt Ltd</h3><span>Senior System Administrator / Practice Lead · Jan 2017 – Mar 2022</span></div><p>Led Linux production operations across 200+ mission-critical banking servers, sustained OS hardening compliance, investigated kernel, filesystem and network issues, automated fleet operations using Ansible, Python and Bash, and managed Veritas high-availability clusters and disaster-recovery testing.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>HCL Technologies · Ericsson India · NaviSite India</h3><span>Senior Specialist / System Engineer · Nov 2010 – Dec 2016</span></div><p>Provided L3 Linux/Solaris support and kernel-level troubleshooting across enterprise accounts, including Deutsche Bank client work. Supported enterprise server estates, physical and virtual builds, PXE provisioning, OS patching, Veritas VxVM and Cluster, storage, backup and disaster-recovery operations.</p></div></article>
       </div>
       <div class="github-banner"><div><span class="section-label">OPEN SOURCE / REPOSITORIES</span><h3>Explore the code behind the work.</h3><p>Visit GitHub for scripts, lab configurations and technical experiments.</p></div><a class="button button-primary" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a></div>
     </section>
@@ -144,7 +97,7 @@
 
     <section class="section-wrap cv-section" id="cv">
       <div><div class="section-label">06 / CAREER PROFILE</div><h2>Want the full<br><span class="gradient-text">career story?</span></h2><p>My CV includes the detailed role history, responsibilities, technologies and achievements behind this portfolio.</p></div>
-      <div class="cv-panel"><div class="cv-file"><span class="file-icon">PDF</span><div><strong>Roshan Wankhede — CV</strong><small>PDF · Professional experience, technical skills, achievements and projects</small></div></div><a class="button button-primary" href="assets/Roshan-Wankhede-CV.pdf" download>Download CV <span>↓</span></a><p class="cv-note">Full career history, key achievements, technical competencies, education and certifications.</p></div>
+      <div class="cv-panel"><div class="cv-file"><span class="file-icon">PDF</span><div><strong>Roshan Wankhede — CV</strong><small>PDF · Two-page professional profile</small></div></div><a class="button button-primary" href="assets/Roshan-Wankhede-CV.pdf" download>Download CV <span>↓</span></a><p class="cv-note">Download the latest CV for complete role details, skills and achievements.</p></div>
     </section>
 
     <section class="section-wrap contact-section" id="contact">
