@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Roshan Wankhede — Senior Kubernetes and Linux Infrastructure Engineer. Production infrastructure, bare-metal Kubernetes, Ceph, Linux and practical engineering notes.">
+  <meta name="description" content="Roshan Wankhede — Senior Kubernetes and Linux Infrastructure Engineer. Production Kubernetes, bare-metal infrastructure, Linux, Ceph and platform operations.">
   <meta property="og:title" content="RoshiLabX | Roshan Wankhede">
   <meta property="og:description" content="Kubernetes, Linux and infrastructure engineering in the real world.">
   <meta property="og:type" content="website">
@@ -16,8 +16,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="RoshiLabX home">
       <span class="brand-mark">R<span>×</span></span>
@@ -25,11 +24,9 @@
     </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#stack">Tech stack</a>
-      <a href="#work">Projects</a>
-      <a href="#lab">Lab notes</a>
-      <a href="#contact" class="nav-cta">Contact <span>↗</span></a>
+      <a href="#about">About</a><a href="#stack">Tech stack</a><a href="#experience">Experience</a>
+      <a href="#work">Projects</a><a href="#lab">Lab notes</a><a href="#cv" class="nav-cta">CV <span>↓</span></a>
+      <a href="#contact" class="nav-cta contact-nav">Contact <span>↗</span></a>
     </nav>
   </header>
 
@@ -38,20 +35,18 @@
       <div class="hero-copy">
         <div class="eyebrow"><span class="status-dot"></span> ENGINEERING THE FOUNDATION</div>
         <h1>Making complex<br><span class="gradient-text">infrastructure</span><br>work in production.</h1>
-        <p class="hero-lede">I’m <strong>Roshan Wankhede</strong> — a Senior Kubernetes &amp; Linux Infrastructure Engineer focused on reliable, production-grade platforms, bare-metal systems and the engineering underneath them.</p>
+        <p class="hero-lede">I’m <strong>Roshan Wankhede</strong> — a Senior Kubernetes &amp; Linux Infrastructure Engineer with 15+ years in IT, focused on reliable production platforms, bare-metal systems and the engineering underneath them.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
           <a class="button button-ghost" href="https://www.linkedin.com/in/roshanwankhede/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
         </div>
         <div class="hero-meta">
-          <div><strong>15+</strong><span>Years in IT</span></div>
-          <i></i>
-          <div><strong>Production</strong><span>First mindset</span></div>
-          <i></i>
+          <div><strong>15+</strong><span>Years in IT</span></div><i></i>
+          <div><strong>Production</strong><span>First mindset</span></div><i></i>
           <div><strong>On-prem</strong><span>Infrastructure focus</span></div>
         </div>
       </div>
-      <div class="hero-visual" aria-label="Decorative infrastructure terminal illustration">
+      <div class="hero-visual" aria-label="Decorative Kubernetes terminal illustration">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
         <div class="terminal-card">
           <div class="terminal-top"><div class="window-dots"><b></b><b></b><b></b></div><span>roshi@lab:~</span><span class="terminal-live">● SYSTEM READY</span></div>
@@ -76,88 +71,75 @@
       <div class="intro-grid">
         <div><h2>Infrastructure is more than <span class="muted-gradient">the cluster.</span></h2></div>
         <div class="intro-text">
-          <p class="large-copy">It’s the operating system, the network, the storage, the runtime and the people who keep everything dependable.</p>
-          <p>My work centres on operating and troubleshooting enterprise infrastructure — especially Kubernetes platforms on bare metal, Linux systems, container runtimes and distributed storage. I value practical engineering, clear diagnostics and changes that are safe to run in production.</p>
-          <p>RoshiLabX is my space to share hands-on projects, useful scripts, lab experiments and lessons learned from infrastructure operations.</p>
-          <div class="experience-line"><span>EXPERIENCE ACROSS ENTERPRISE ENVIRONMENTS</span><strong>CEVA Logistics&nbsp; · &nbsp;HSBC&nbsp; · &nbsp;Deutsche Bank</strong></div>
+          <p class="large-copy">I’m Roshan Wankhede, a Senior Kubernetes and Linux Infrastructure Engineer with 15+ years of experience in IT and enterprise infrastructure operations.</p>
+          <p>My work centres on running and supporting business-critical platforms, especially bare-metal Kubernetes environments and the Linux systems beneath them. I work across cluster operations, node lifecycle and troubleshooting, container runtimes such as containerd, and distributed storage technologies including Ceph and Rook-Ceph.</p>
+          <p>One of my key platform experiences has been supporting the Docker-to-containerd migration across nine production Kubernetes clusters, achieving the migration with zero downtime. I also work on complex infrastructure investigations involving kubelet and containerd, Linux performance and kernel issues, storage paths and multipath, networking, and production reliability.</p>
+          <p>I bring a hands-on, operations-first approach: start with evidence, understand the full infrastructure path, isolate the failure domain, make controlled changes and verify the outcome. I build practical Bash-based diagnostic tools and value clear runbooks, repeatable checks and knowledge sharing over automation for its own sake.</p>
+          <p>Through RoshiLabX, I share practical notes, lab work and lessons from Kubernetes, Linux, storage and platform engineering—with a focus on how infrastructure behaves in real production environments.</p>
+          <div class="experience-line"><span>ENTERPRISE ENVIRONMENTS</span><strong>CEVA Logistics&nbsp; · &nbsp;HSBC&nbsp; · &nbsp;Deutsche Bank</strong></div>
         </div>
       </div>
     </section>
 
     <section class="section-wrap stack-section" id="stack">
-      <div class="section-heading">
-        <div><div class="section-label">02 / TECHNOLOGY</div><h2>Tools of the trade<span class="accent">.</span></h2></div>
-        <p>Built around the technologies I work with across infrastructure operations, platform engineering and automation.</p>
-      </div>
+      <div class="section-heading"><div><div class="section-label">02 / TECHNOLOGY</div><h2>Tools of the trade<span class="accent">.</span></h2></div><p>Technologies used across infrastructure operations, platform engineering, troubleshooting and delivery.</p></div>
       <div class="stack-grid">
-        <article class="stack-card"><div class="stack-icon">⎈</div><h3>Kubernetes platform</h3><p>Kubernetes · kubeadm · Rook · Rancher · Helm</p><div class="tag-row"><span>Cluster operations</span><span>Upgrades</span><span>Troubleshooting</span></div></article>
-        <article class="stack-card"><div class="stack-icon">⌁</div><h3>Linux &amp; systems</h3><p>Linux · systemd · sysctl · kernel · performance</p><div class="tag-row"><span>RHEL family</span><span>Diagnostics</span><span>Storage</span></div></article>
-        <article class="stack-card"><div class="stack-icon">▦</div><h3>Containers &amp; delivery</h3><p>containerd · Docker · Harbor · Argo CD · FluxCD · Tekton</p><div class="tag-row"><span>Image lifecycle</span><span>GitOps</span><span>CI/CD</span></div></article>
-        <article class="stack-card"><div class="stack-icon">◈</div><h3>Storage &amp; networking</h3><p>Ceph · Rook-Ceph · multipath · SAN · Calico · MetalLB</p><div class="tag-row"><span>Persistent storage</span><span>Networking</span><span>Capacity</span></div></article>
-        <article class="stack-card"><div class="stack-icon">⌘</div><h3>Automation &amp; scripting</h3><p>Bash · Python (learning) · operational tooling</p><div class="tag-row"><span>Health checks</span><span>Diagnostics</span><span>Reporting</span></div></article>
-        <article class="stack-card"><div class="stack-icon">◉</div><h3>Observability</h3><p>Prometheus · Grafana · logs · events · metrics</p><div class="tag-row"><span>Monitoring</span><span>Alerting</span><span>Root cause</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⎈</div><h3>Kubernetes platform</h3><p>Kubernetes · kubeadm · Rancher · Helm · Rook</p><div class="tag-row"><span>Cluster operations</span><span>Node lifecycle</span><span>Troubleshooting</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⌁</div><h3>Linux &amp; systems</h3><p>Linux · systemd · sysctl · kernel · kdump</p><div class="tag-row"><span>RHEL / Oracle Linux</span><span>Performance</span><span>Diagnostics</span></div></article>
+        <article class="stack-card"><div class="stack-icon">▦</div><h3>Containers &amp; delivery</h3><p>containerd · Docker · Harbor · Argo CD · FluxCD · Tekton</p><div class="tag-row"><span>CRI</span><span>GitOps</span><span>CI/CD</span></div></article>
+        <article class="stack-card"><div class="stack-icon">◈</div><h3>Storage &amp; networking</h3><p>Ceph · Rook-Ceph · SAN · multipath · Calico · MetalLB</p><div class="tag-row"><span>Persistent storage</span><span>Network paths</span><span>Capacity</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⌘</div><h3>Automation &amp; tooling</h3><p>Bash · SSH · Python fundamentals · Git</p><div class="tag-row"><span>Health checks</span><span>Read-only diagnostics</span><span>Reporting</span></div></article>
+        <article class="stack-card"><div class="stack-icon">◉</div><h3>Observability</h3><p>Prometheus · Grafana · logs · events · metrics</p><div class="tag-row"><span>Monitoring</span><span>Alerting</span><span>Root cause analysis</span></div></article>
+        <article class="stack-card"><div class="stack-icon">⌂</div><h3>Source &amp; artifact tools</h3><p>GitHub · Bitbucket · Nexus · Harbor</p><div class="tag-row"><span>Version control</span><span>Artifact management</span><span>Image registry</span></div></article>
+        <article class="stack-card"><div class="stack-icon">▤</div><h3>Virtualization &amp; lab</h3><p>VirtualBox · Vagrant · on-prem lab environments</p><div class="tag-row"><span>Linux VMs</span><span>Cluster practice</span><span>Lab builds</span></div></article>
       </div>
     </section>
 
-    <section class="section-wrap work-section" id="work">
-      <div class="section-heading">
-        <div><div class="section-label">03 / SELECTED WORK</div><h2>Problems worth solving<span class="accent">.</span></h2></div>
-        <p>A selection of infrastructure themes and practical work. Detailed write-ups and repository links can be added as each project is published.</p>
+    <section class="section-wrap experience-section" id="experience">
+      <div class="section-heading"><div><div class="section-label">03 / EXPERIENCE</div><h2>Enterprise operations<span class="accent">.</span></h2></div><p>Experience supporting business-critical infrastructure in large enterprise environments.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>CEVA Logistics</h3><span>Enterprise infrastructure</span></div><p>Production Kubernetes and Ceph environments, bare-metal Linux operations, cluster reliability, storage troubleshooting and operational diagnostics.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>HSBC</h3><span>Enterprise environment</span></div><p>Infrastructure engineering experience in a large-scale enterprise setting.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>Deutsche Bank</h3><span>Enterprise environment</span></div><p>Infrastructure engineering experience in a global financial-services environment.</p></div></article>
       </div>
+      <p class="section-footnote">Role titles, dates and detailed responsibilities can be added from the final CV to keep this timeline precise.</p>
+    </section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading"><div><div class="section-label">04 / SELECTED WORK</div><h2>Problems worth solving<span class="accent">.</span></h2></div><p>Representative engineering work. Sensitive production details are intentionally excluded; public write-ups and repositories can be linked as they are published.</p></div>
       <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-top"><span class="project-type">01 / PLATFORM ENGINEERING</span><span class="project-symbol">⎈</span></div>
-          <h3>Kubernetes platform operations</h3>
-          <p>Operating production Kubernetes environments with a focus on node health, kubelet and container runtime behaviour, cluster networking and safe troubleshooting.</p>
-          <div class="project-tags"><span>Kubernetes</span><span>kubeadm</span><span>containerd</span></div>
-          <div class="project-bottom"><span>OPERATIONS · RELIABILITY</span><span class="arrow-mark">↗</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">02 / STORAGE</span><span class="project-symbol">◈</span></div>
-          <h3>Ceph &amp; persistent storage</h3>
-          <p>Working through distributed storage health, OSD behaviour, capacity, Kubernetes persistent volumes and storage-path diagnostics.</p>
-          <div class="project-tags"><span>Ceph</span><span>Rook</span><span>Linux storage</span></div>
-          <div class="project-bottom"><span>STORAGE · RESILIENCE</span><span class="arrow-mark">↗</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">03 / TOOLING</span><span class="project-symbol">⌘</span></div>
-          <h3>Infrastructure diagnostic scripts</h3>
-          <p>Building practical Bash tools for node health checks, network error monitoring, DiskPressure investigation and system configuration validation.</p>
-          <div class="project-tags"><span>Bash</span><span>SSH</span><span>Read-only checks</span></div>
-          <div class="project-bottom"><span>AUTOMATION · DIAGNOSTICS</span><span class="arrow-mark">↗</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">04 / DELIVERY</span><span class="project-symbol">⇢</span></div>
-          <h3>Container &amp; GitOps workflow</h3>
-          <p>Exploring image management and deployment workflows using Harbor, Argo CD and Tekton for repeatable application delivery.</p>
-          <div class="project-tags"><span>Harbor</span><span>Argo CD</span><span>Tekton</span></div>
-          <div class="project-bottom"><span>CI/CD · GITOPS</span><span class="arrow-mark">↗</span></div>
-        </article>
+        <article class="project-card project-featured"><div class="project-top"><span class="project-type">01 / PLATFORM ENGINEERING</span><span class="project-symbol">⎈</span></div><h3>Docker to containerd migration</h3><p>Supported migration of Kubernetes production workloads from Docker to containerd across nine production clusters, with a zero-downtime outcome.</p><div class="project-tags"><span>Kubernetes</span><span>containerd</span><span>CRI</span></div><div class="project-bottom"><span>PLATFORM · MIGRATION</span><span class="arrow-mark">↗</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">02 / STORAGE</span><span class="project-symbol">◈</span></div><h3>Ceph &amp; persistent storage</h3><p>Operational troubleshooting across Ceph and Rook-Ceph: OSD health, capacity, placement groups, persistent volumes and storage-path visibility.</p><div class="project-tags"><span>Ceph</span><span>Rook</span><span>Linux storage</span></div><div class="project-bottom"><span>STORAGE · RESILIENCE</span><span class="arrow-mark">↗</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">03 / RELIABILITY</span><span class="project-symbol">⌘</span></div><h3>Production diagnostics toolkit</h3><p>Practical Bash-based checks for Kubernetes node health, RX error monitoring, DiskPressure investigation and Linux configuration validation.</p><div class="project-tags"><span>Bash</span><span>SSH</span><span>Read-only checks</span></div><div class="project-bottom"><span>OPERATIONS · DIAGNOSTICS</span><span class="arrow-mark">↗</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">04 / DELIVERY</span><span class="project-symbol">⇢</span></div><h3>Container image &amp; GitOps workflow</h3><p>Building a lab delivery workflow with Harbor for image storage, Tekton for pipeline execution and Argo CD for Kubernetes deployment.</p><div class="project-tags"><span>Harbor</span><span>Tekton</span><span>Argo CD</span></div><div class="project-bottom"><span>CI/CD · GITOPS LAB</span><span class="arrow-mark">↗</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">05 / LINUX</span><span class="project-symbol">⌁</span></div><h3>Kernel crash &amp; node investigations</h3><p>Hands-on investigation using journal and kubelet logs, kdump, vmcore artefacts, sysctl, systemd and node-level diagnostics.</p><div class="project-tags"><span>Linux</span><span>kdump</span><span>RCA</span></div><div class="project-bottom"><span>SYSTEMS · ROOT CAUSE</span><span class="arrow-mark">↗</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">06 / NETWORK &amp; STORAGE</span><span class="project-symbol">⌖</span></div><h3>Multipath and Kubernetes storage mapping</h3><p>Collecting pod, node, filesystem, device and WWID information to trace Kubernetes workloads to underlying storage paths.</p><div class="project-tags"><span>Multipath</span><span>WWID</span><span>Linux</span></div><div class="project-bottom"><span>STORAGE · TRACEABILITY</span><span class="arrow-mark">↗</span></div></article>
       </div>
       <div class="github-banner"><div><span class="section-label">OPEN SOURCE / REPOSITORIES</span><h3>Explore the code behind the work.</h3><p>Visit GitHub for scripts, lab configurations and technical experiments.</p></div><a class="button button-primary" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a></div>
     </section>
 
-    <section class="lab-section" id="lab">
-      <div class="section-wrap lab-inner">
-        <div class="lab-copy"><div class="section-label">04 / THE LAB</div><h2>Learn it.<br><span class="gradient-text">Break it.</span><br>Understand it.</h2><p>RoshiLabX is also a hands-on learning space: building Kubernetes labs, testing infrastructure components and documenting what actually happens under the hood.</p><a class="text-link" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">Explore lab repositories <span>↗</span></a></div>
-        <div class="lab-console">
-          <div class="console-heading"><span>LAB / CURRENT FOCUS</span><span class="console-live">● ACTIVE LEARNING</span></div>
-          <div class="lab-item"><span class="lab-index">01</span><div><strong>Bare-metal Kubernetes</strong><small>Cluster lifecycle · kubeadm · node operations</small></div><span class="lab-status">EXPLORING</span></div>
-          <div class="lab-item"><span class="lab-index">02</span><div><strong>Container runtime</strong><small>containerd · CRI · image management</small></div><span class="lab-status">BUILDING</span></div>
-          <div class="lab-item"><span class="lab-index">03</span><div><strong>Storage &amp; observability</strong><small>Ceph · Prometheus · Grafana</small></div><span class="lab-status">LEARNING</span></div>
-          <div class="lab-item"><span class="lab-index">04</span><div><strong>GitOps &amp; pipelines</strong><small>Harbor · Argo CD · Tekton</small></div><span class="lab-status">EXPLORING</span></div>
-          <div class="console-note"><span>NOTE &gt;</span> Real systems. Reproducible labs. Honest write-ups.</div>
-        </div>
+    <section class="lab-section" id="lab"><div class="section-wrap lab-inner">
+      <div class="lab-copy"><div class="section-label">05 / ROSHILABX LAB</div><h2>Learn it.<br><span class="gradient-text">Break it.</span><br>Understand it.</h2><p>A hands-on learning space for building Kubernetes labs, testing infrastructure components and documenting what happens under the hood.</p><a class="text-link" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">Explore lab repositories <span>↗</span></a></div>
+      <div class="lab-console"><div class="console-heading"><span>LAB / CURRENT FOCUS</span><span class="console-live">● HANDS-ON LAB</span></div>
+        <div class="lab-item"><span class="lab-index">01</span><div><strong>Bare-metal Kubernetes</strong><small>kubeadm · node lifecycle · cluster operations</small></div><span class="lab-status">BUILDING</span></div>
+        <div class="lab-item"><span class="lab-index">02</span><div><strong>Container runtime</strong><small>containerd · CRI · image management</small></div><span class="lab-status">TESTING</span></div>
+        <div class="lab-item"><span class="lab-index">03</span><div><strong>Storage &amp; observability</strong><small>Rook-Ceph · Prometheus · Grafana</small></div><span class="lab-status">EXPLORING</span></div>
+        <div class="lab-item"><span class="lab-index">04</span><div><strong>GitOps &amp; pipelines</strong><small>Harbor · Tekton · Argo CD</small></div><span class="lab-status">BUILDING</span></div>
+        <div class="console-note"><span>NOTE &gt;</span> Lab experiments are identified as lab work, separate from production experience.</div>
       </div>
+    </div></section>
+
+    <section class="section-wrap cv-section" id="cv">
+      <div><div class="section-label">06 / CAREER PROFILE</div><h2>Want the full<br><span class="gradient-text">career story?</span></h2><p>My CV includes the detailed role history, responsibilities, technologies and achievements behind this portfolio.</p></div>
+      <div class="cv-panel"><div class="cv-file"><span class="file-icon">PDF</span><div><strong>Roshan Wankhede — CV</strong><small>Upload your latest approved CV PDF to activate the download.</small></div></div><a class="button button-primary" href="assets/Roshan-Wankhede-CV.pdf" download>Download CV <span>↓</span></a><p class="cv-note">To enable this button, add your PDF to the <code>assets</code> folder with the exact filename <code>Roshan-Wankhede-CV.pdf</code>.</p></div>
     </section>
 
     <section class="section-wrap contact-section" id="contact">
-      <div class="section-label">05 / GET IN TOUCH</div>
+      <div class="section-label">07 / GET IN TOUCH</div>
       <div class="contact-content"><h2>Let’s talk<br><span class="gradient-text">infrastructure.</span></h2><p>Interested in Kubernetes platform engineering, Linux infrastructure, production operations or technical collaboration? Let’s connect.</p><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/roshanwankhede/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a><a class="button button-ghost" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a></div></div>
       <div class="contact-orbit">R<span>×</span></div>
     </section>
   </main>
-
   <footer class="site-footer"><a class="footer-brand" href="#home">ROSHILAB<span>X</span></a><span>Built with curiosity. Operated with discipline.</span><span>© <span id="year"></span> Roshan Wankhede</span></footer>
   <script src="script.js"></script>
 </body>
