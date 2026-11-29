@@ -31,13 +31,25 @@
   </header>
 
   <main>
-    <section class="brand-hero" id="home" aria-label="RoshiLabX infrastructure engineering">
-      <img class="brand-hero-image" src="assets/roshilabx-hero.webp" alt="RoshiLabX — Learn, Build, Deploy. A blue-lit data centre with Kubernetes, Linux, AI, Grafana, Prometheus, FluxCD and Docker symbols.">
-      <div class="brand-hero-actions">
-        <a class="button button-primary" href="#experience">Explore experience <span>↘</span></a>
-        <a class="button button-ghost" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">Explore GitHub <span>↗</span></a>
+    <section class="showcase-hero" id="home" aria-label="RoshiLabX infrastructure engineering">
+      <div class="hero-backdrop" aria-hidden="true"><div class="rack rack-left"></div><div class="rack rack-right"></div><div class="world-grid"></div></div>
+      <div class="showcase-inner">
+        <div class="showcase-copy">
+          <div class="eyebrow"><span class="status-dot"></span> ENGINEERING THE FOUNDATION</div>
+          <h1>Engineering reliable<br><span class="gradient-text">infrastructure.</span><br>Powering production.</h1>
+          <p class="hero-lede"><strong>Roshan Wankhede</strong> — Senior Kubernetes &amp; Linux Infrastructure Engineer<br>15+ years in IT and enterprise infrastructure operations.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">Explore my work <span>↗</span></a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/roshanwankhede/" target="_blank" rel="noreferrer">in &nbsp; Connect on LinkedIn <span>↗</span></a>
+          </div>
+        </div>
+        <div class="showcase-terminal" aria-label="Illustrative Kubernetes cluster status">
+          <div class="terminal-top"><span class="window-dots"><b></b><b></b><b></b></span><strong>roshi@lab:~</strong><span class="terminal-live">● SYSTEM READY</span></div>
+          <div class="terminal-body"><p><span class="prompt">roshi@lab:~$</span> kubectl get nodes</p><div class="terminal-table"><span>NAME</span><span>STATUS</span><span>ROLE</span></div><div class="row-data"><span>k8s-control-01</span><em>Ready</em><span>control-plane</span></div><div class="row-data"><span>k8s-worker-01</span><em>Ready</em><span>worker</span></div><div class="row-data"><span>k8s-worker-02</span><em>Ready</em><span>worker</span></div><div class="terminal-foot"><span>● containerd</span><span>● networking</span><span>● storage</span></div></div>
+        </div>
+        <div class="showcase-orbit"><div class="orbit-core">⎈</div><span>🐧<small>Linux</small></span><span>⎈<small>Kubernetes</small></span><span>◉<small>Grafana</small></span><span>◌<small>Prometheus</small></span><span>◆<small>FluxCD</small></span><span>▦<small>Docker</small></span></div>
+        <div class="hero-stats"><div><span class="stat-icon">▦</span><strong>15+</strong><small>Years in IT</small></div><div><span class="stat-icon">▱</span><strong>9</strong><small>Production clusters</small></div><div><span class="stat-icon">▤</span><strong>Bare-metal</strong><small>Infrastructure</small></div></div>
       </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
     <section class="section-wrap intro-section" id="about">
@@ -75,11 +87,11 @@
 
     <section class="section-wrap experience-section" id="experience">
       <div class="section-heading"><div><div class="section-label">03 / EXPERIENCE</div><h2>Enterprise operations<span class="accent">.</span></h2></div><p>Experience supporting business-critical infrastructure in large enterprise environments.</p></div>
-      <div class="timeline">
-        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>CEVA Logistics / Megamax Services</h3><span>Senior Kubernetes Platform Engineer · Oct 2022 – Present</span></div><p>Provision and operate production bare-metal Kubernetes clusters using kubeadm and Kubespray; manage upgrades, node scaling, certificate rotation and maintenance. Led zero-downtime Docker-to-containerd migration across nine production clusters. Operate Ceph storage and multi-cluster upgrades, maintain Prometheus, Grafana, Thanos and EFK observability, and lead production troubleshooting and RCA.</p></div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>Tech Mahindra <small>(Client: Jackson National)</small></h3><span>Senior Software Engineer – Kubernetes Platform · Apr 2022 – Sep 2022</span></div><p>Managed Kubernetes clusters on on-premises KVM and AKS; performed cluster upgrades, node maintenance and certificate lifecycle management. Administered Rancher multi-tenancy, namespace quotas and RBAC, and supported Apache Kafka brokers and pods in production.</p></div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>HSBC Software Pvt Ltd</h3><span>Senior System Administrator / Practice Lead · Jan 2017 – Mar 2022</span></div><p>Led Linux production operations across 200+ mission-critical banking servers, sustained OS hardening compliance, investigated kernel, filesystem and network issues, automated fleet operations using Ansible, Python and Bash, and managed Veritas high-availability clusters and disaster-recovery testing.</p></div></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div><div class="timeline-top"><h3>HCL Technologies · Ericsson India · NaviSite India</h3><span>Senior Specialist / System Engineer · Nov 2010 – Dec 2016</span></div><p>Provided L3 Linux/Solaris support and kernel-level troubleshooting across enterprise accounts, including Deutsche Bank client work. Supported enterprise server estates, physical and virtual builds, PXE provisioning, OS patching, Veritas VxVM and Cluster, storage, backup and disaster-recovery operations.</p></div></article>
+      <div class="experience-cards">
+        <article class="experience-card"><div class="experience-card-icon">⬡</div><h3>CEVA Logistics /<br>Megamax Services</h3><strong>Senior Kubernetes Platform Engineer</strong><time>Oct 2022 – Present</time><p>Production Kubernetes, Docker-to-containerd migration across nine clusters, Ceph operations, observability and platform reliability.</p></article>
+        <article class="experience-card"><div class="experience-card-icon">⌘</div><h3>Tech Mahindra —<br>Client: Jackson National</h3><strong>Senior Software Engineer – Kubernetes Platform</strong><time>Apr 2022 – Sep 2022</time><p>Kubernetes on on-prem KVM and AKS, Rancher multi-tenancy, cluster upgrades, Kafka support and production operations.</p></article>
+        <article class="experience-card"><div class="experience-card-icon">▤</div><h3>HSBC Software Pvt Ltd</h3><strong>Senior System Administrator / Practice Lead</strong><time>Jan 2017 – Mar 2022</time><p>Linux operations for 200+ banking servers, automation with Ansible and Bash, kernel troubleshooting and Veritas DR.</p></article>
+        <article class="experience-card"><div class="experience-card-icon">▥</div><h3>HCL Technologies /<br>Ericsson India / NaviSite India</h3><strong>Senior Specialist / System Engineer</strong><time>Nov 2010 – Dec 2016</time><p>L3 Linux/Solaris support, server builds, storage, Veritas/LVM/ZFS, backup and DR, including Deutsche Bank client work.</p></article>
       </div>
       <div class="github-banner"><div><span class="section-label">OPEN SOURCE / REPOSITORIES</span><h3>Explore the code behind the work.</h3><p>Visit GitHub for scripts, lab configurations and technical experiments.</p></div><a class="button button-primary" href="https://github.com/roshilabx" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a></div>
     </section>
